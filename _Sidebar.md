@@ -1,4 +1,5 @@
-# [Home](https://github.com/romankh/gsm-assessment-toolkit/wiki)
+# General
+* [Home](https://github.com/romankh/gsm-assessment-toolkit/wiki)
 # Installation
 * Coming soon
 # Usage
