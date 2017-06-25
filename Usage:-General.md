@@ -1,6 +1,30 @@
+# Overview
+GAT provides a set of system commands that are part of the framework itself. Those commands are documented in the next section. For the sake of extensibility, GAT's architecture is plugin-based, most functionality is implemented in plugins. Those plugins are located in the `plugin` - package of GAT. GAT also looks at `~/.gat/plugins` for custom plugins that are not distributed together with the source code.
+
+## Help
+
+For every command, you can use the help-option to print the command-specific help. 
+The following example shows the output for the config command.
+
+```
+gat > config -h
+usage: config [-h] {save,set,show} ...
+
+Manage configuration.
+
+positional arguments:
+  {save,set,show}  commands
+    save           Saves the current state of config to user's config file.
+    set            Set the value of a config option.
+    show           Show current configuration.
+
+optional arguments:
+  -h, --help       show this help message and exit
+```
+
 # System commands of the framework
 
-## help
+## Command help
 The command help outputs a list of all available commands:
 
 ```
@@ -31,10 +55,10 @@ tmsi_correlation: Perform TMSI-MSISDN correlation.
 wireshark: Launch wireshark and start sniffing.
 ```
 
-## config
+## Command config
 GAT provides a centralized configuration file where settings for plugins, tools and GAT itself are stored. By default this file is located at `~/.gat/gat.conf`. While the file can be edited directly, GAT provides the config commands for managing the configuration.
 
-### config show
+### Command config show
 Prints the actual configuration settings:
 ```
 gat > config show
@@ -62,8 +86,8 @@ gat > config show
   ppm = -45
 ```
 
-### config set
+### Command config set
 Set a value for a section and an option in the config. This settings are not persisted and valid in the actual session only, until you use `config save` to persist the current settings to your config file.
 
-### config save
+### Command config save
 Saves the current config settings to the configuration file located at `~/.gat/gat.conf`
