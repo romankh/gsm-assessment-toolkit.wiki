@@ -27,7 +27,7 @@ GAT has an autocomplete feature capable of completing commands and arguments. Th
 
 # System commands of the framework
 
-## Command help
+## help
 The command help outputs a list of all available commands:
 
 ```
@@ -58,10 +58,10 @@ tmsi_correlation: Perform TMSI-MSISDN correlation.
 wireshark: Launch wireshark and start sniffing.
 ```
 
-## Command config
+## config
 GAT provides a centralized configuration file where settings for plugins, tools and GAT itself are stored. By default this file is located at `~/.gat/gat.conf`. While the file can be edited directly, GAT provides the config commands for managing the configuration.
 
-### Command config show
+### config show
 Prints the actual configuration settings:
 ```
 gat > config show
@@ -89,8 +89,23 @@ gat > config show
   ppm = -45
 ```
 
-### Command config set
+### config set
 Set a value for a section and an option in the config. This settings are not persisted and valid in the actual session only, until you use `config save` to persist the current settings to your config file.
 
-### Command config save
+The following example sets the value for option _password_ in section _hlrlookups.com_:
+```
+config set hlrlookups.com password 1234
+```
+
+### config save
 Saves the current config settings to the configuration file located at `~/.gat/gat.conf`
+
+## session
+The session commands are currently not implemented. Its intended to provide a session management, which allows grouping and managing different assessment sessions.
+
+## clear
+Simply clears the screen. You can also use the shortcut <Ctrl> + L
+
+## quit
+Quit and exit GAT. 
+
