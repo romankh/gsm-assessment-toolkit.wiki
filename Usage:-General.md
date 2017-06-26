@@ -21,6 +21,9 @@ positional arguments:
 optional arguments:
   -h, --help       show this help message and exit
 ```
+## Autocomplete
+
+GAT has an autocomplete feature capable of completing commands and arguments. The completion is triggered with the TAB key.
 
 # System commands of the framework
 
