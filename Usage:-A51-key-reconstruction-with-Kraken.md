@@ -1,6 +1,6 @@
 # Reconstruction of A5/1 session keys
 
-The command `a51_kraken` provides capability of fully-automated recovery of A5/1 session keys using Kraken and its rainbow tables.
+The command `a51_kraken` provides capability of fully-automated recovery of A5/1 session keys using Kraken and its rainbow tables. It analyzes the provided capture, guesses a combination of encrypted and plain messages, xor's the bursts and feeds it to Kraken.
 
 ## prerequisites
 1. A running Kraken with its network interface started
