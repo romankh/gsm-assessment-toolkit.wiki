@@ -15,12 +15,12 @@ See the [config](https://github.com/romankh/gsm-assessment-toolkit/wiki/Usage:-G
 
 ## Usage
 
-Input file: you can either provide a burst file as input using the `--bursts` parameter, or a cfile formatted file using the `--cfile` parameter. If you use the `--cfile` parameter, you will also have to provide ARFCN or frequency, correction ppm, sample rate and gain. See `a51_kraken -h` for more details.
+**Input file**: you can either provide a burst file as input using the `--bursts` parameter, or a cfile formatted file using the `--cfile` parameter. If you use the `--cfile` parameter, you will also have to provide ARFCN or frequency, correction ppm, sample rate and gain. See `a51_kraken -h` for more details.
 
-Transmission: You need to specify the transmission for which the key should be recovered. This is done by providing either the frame number of an Immediate Assignment with the `--frame-ia` parameter, or the frame number of a Cipher Mode Command with the `--frame-cmc` parameter. You can use the [analyze](https://github.com/romankh/gsm-assessment-toolkit/wiki/Usage:-Data-analyzation) command to retrieve this information.
+**Transmission**: You need to specify the transmission for which the key should be recovered. This is done by providing either the frame number of an Immediate Assignment with the `--frame-ia` parameter, or the frame number of a Cipher Mode Command with the `--frame-cmc` parameter. You can use the [analyze](https://github.com/romankh/gsm-assessment-toolkit/wiki/Usage:-Data-analyzation) command to retrieve this information.
 
-Timeslot: Using the `-t` parameter you need to specify the timeslot on which the provided Immediate Assignment or Cipher Mode Command can be found.
+**Timeslot**: Using the `-t` parameter you need to specify the timeslot on which the provided Immediate Assignment or Cipher Mode Command can be found.
 
-Recovery mode: There are two approaches for getting a pair of ciphered and plaintext messages, one using messages on SDCCH, and one using messages on SACCH. By using the parameter `-m` with arguments `SDCCH`, `SACCH` or  `SDCCH/SACCH` you can control the channel.
+**Recovery mode**: There are two approaches for getting a pair of ciphered and plaintext messages, one using messages on SDCCH, and one using messages on SACCH. By using the parameter `-m` with arguments `SDCCH`, `SACCH` or  `SDCCH/SACCH` you can control the channel.
 
 
