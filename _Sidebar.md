@@ -12,7 +12,7 @@
 * [A5/1 key reconstruction](https://github.com/romankh/gsm-assessment-toolkit/wiki/Usage:-A51-key-reconstruction-with-Kraken)
 * [HLR lookup](https://github.com/romankh/gsm-assessment-toolkit/wiki/Usage:-HLR-lookup)
 * [SMS sending](https://github.com/romankh/gsm-assessment-toolkit/wiki/Usage:-SMS-sending)
-* [TMSI extraction](https://github.com/romankh/gsm-assessment-toolkit/wiki/Usage:-TMSI-sniffing)
+* [TMSI extraction](https://github.com/romankh/gsm-assessment-toolkit/wiki/Usage:-TMSI-extraction)
 * [TMSI / subscriber correlation](https://github.com/romankh/gsm-assessment-toolkit/wiki/Usage:-TMSI-subscriber-correlation)
 * [ARFCN / frequency conversion](https://github.com/romankh/gsm-assessment-toolkit/wiki/Usage:-ARFCN-to-Frequency-conversion)
 # Development
