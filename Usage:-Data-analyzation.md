@@ -22,4 +22,12 @@ The command can be configured using the following parameters:
 
 ## tmsi
 
-coming soon
+The command can be configured using the following parameters:
+
+* `-t`: The timeslot to analyze.
+* `--bursts`: The burst file holding the captured data.
+* `-m`: The mode / configuration of the timeslot. Either BCCH_SDCCH4 for combined or SDCCH8 for non-combined channels.
+* `-o`: An output file to which the extracted TMSIs are written.
+* `-v`: Verbose mode. If set, all captured TMSIs are written to console. Be aware that a capture file can contain thousands of TMSIs.
+
+The output file resulting from execution contains the TMSI (in some cases the IMSI if it was used in the paging request) and the number of paging requests in which the TMSI was used, separated by a colon.
