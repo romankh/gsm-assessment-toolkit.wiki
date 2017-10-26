@@ -13,7 +13,7 @@
 * [HLR lookup](https://github.com/romankh/gsm-assessment-toolkit/wiki/Usage:-HLR-lookup)
 * [SMS sending](https://github.com/romankh/gsm-assessment-toolkit/wiki/Usage:-SMS-sending)
 * [TMSI / subscriber correlation](https://github.com/romankh/gsm-assessment-toolkit/wiki/Usage:-TMSI-subscriber-correlation)
-* [ARFCN / frequency conversion](https://github.com/romankh/gsm-assessment-toolkit/wiki/Usage:-ARFCN-to-Frequency-conversion)
+* [ARFCN / frequency conversion](https://github.com/romankh/gsm-assessment-toolkit/wiki/Usage:-ARFCN-----Frequency-conversion)
 # Development
 * [Contribution](https://github.com/romankh/gsm-assessment-toolkit/wiki/Dev:-Contribution)
 * [Plugin development](https://github.com/romankh/gsm-assessment-toolkit/wiki/Dev:-Plugins)
