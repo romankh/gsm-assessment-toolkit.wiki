@@ -5,6 +5,7 @@ The command `a51_kraken` provides capability of fully-automated recovery of A5/1
 ## Prerequisites
 1. A running Kraken with its network interface started
 2. The program `find_kc` of Kraken must be available on the path of the computer running gat
+3. The program `gsmframecoder` must be available on the path of the computer running gat
 
 ## Config
 
